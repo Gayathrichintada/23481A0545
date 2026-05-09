@@ -18,7 +18,7 @@ async function getDepots() {
       }
     );
 
-    console.log("Depots Fetched Successfully");
+    console.log("depots fetched successfully");
 
     return response.data.depots;
 
@@ -53,7 +53,7 @@ async function getVehicles() {
       }
     );
 
-    console.log("Vehicles Fetched Successfully");
+    console.log("vehicles fetched success");
 
     return response.data.vehicles;
 
@@ -76,7 +76,7 @@ async function getVehicles() {
 }
 
 // 0/1 Knapsack Dynamic Programming
-function optimizeVehicles(vehicles, hours) {
+function calculateImpact(vehicles, hours) {
 
   const n = vehicles.length;
 
@@ -112,7 +112,7 @@ async function runScheduler() {
 
   try {
 
-    console.log("Scheduler Started");
+    console.log("scheduler started");
 
     await Log(
       "backend",
@@ -130,7 +130,7 @@ async function runScheduler() {
 
     for (const depot of depots) {
 
-      const bestImpact = optimizeVehicles(
+      const bestImpact = calculateImpact(
         vehicles,
         depot.MechanicHours
       );

@@ -15,7 +15,7 @@ router.get("/", async (req, res) => {
   );
 
   res.json({
-    message: "Backend Working"
+    message: "yes backend working"
   });
 });
 
@@ -32,13 +32,13 @@ router.get("/notifications", async (req, res) => {
     notifications: [
       {
         id: 1,
-        title: "Placement Drive",
-        message: "Company drive tomorrow"
+        title: "drive",
+        message: "all the best"
       },
       {
         id: 2,
-        title: "Exam Alert",
-        message: "Internal exams next week"
+        title: "result",
+        message: "well done"
       }
     ]
   });
